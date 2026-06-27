@@ -1,0 +1,154 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#fff;
+color:#333;
+}
+
+header{
+background:#5b2c83;
+padding:15px 40px;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:80vh;
+background:linear-gradient(
+rgba(0,0,0,.5),
+rgba(0,0,0,.5)
+),
+url("purple-lace.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#d4af37;
+color:black;
+text-decoration:none;
+margin-top:15px;
+border-radius:5px;
+}
+
+.welcome,
+.about,
+.contact{
+padding:60px 10%;
+text-align:center;
+}
+
+.page-title{
+text-align:center;
+margin:40px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+box-shadow:0 0 15px rgba(0,0,0,.1);
+padding:15px;
+border-radius:10px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin:15px 0;
+}
+
+.card a{
+display:block;
+background:#25D366;
+color:white;
+text-decoration:none;
+padding:10px;
+border-radius:5px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+}
+
+.gold{
+color:#D4AF37;
+}
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+height:350px;
+object-fit:cover;
+}
